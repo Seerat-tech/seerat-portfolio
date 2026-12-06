@@ -4,7 +4,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Seerat Verma | Portfolio</title>
 
 <style>
@@ -20,225 +19,220 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    color: #292f36;
-    background: #fff;
+    color: #303943;
+    background: #ffffff;
     line-height: 1.7;
 }
 
 .container {
     width: 86%;
-    max-width: 1120px;
+    max-width: 1080px;
     margin: auto;
 }
 
 /* Navigation */
 
 header {
-    border-bottom: 1px solid #e8e8e8;
+    border-bottom: 1px solid #e9ebed;
 }
 
 nav {
-    min-height: 76px;
+    min-height: 75px;
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
 }
 
 .logo {
-    font-size: 18px;
+    color: #203650;
+    font-size: 17px;
     font-weight: bold;
-    color: #172b45;
     letter-spacing: 1px;
 }
 
 .nav-links {
     display: flex;
-    gap: 30px;
+    gap: 27px;
 }
 
 .nav-links a {
     text-decoration: none;
-    color: #555e68;
+    color: #59636e;
     font-size: 14px;
 }
 
 .nav-links a:hover {
-    color: #315e91;
+    color: #426c96;
 }
 
 /* Startseite */
 
 .hero {
-    min-height: 520px;
+    min-height: 490px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 60px;
-    padding-top: 65px;
-    padding-bottom: 65px;
+    gap: 55px;
+    padding: 65px 0;
 }
 
 .hero-text {
     max-width: 650px;
 }
 
-.small-heading {
-    color: #527ba4;
-    font-size: 13px;
+.eyebrow {
+    color: #6685a4;
+    font-size: 12px;
+    letter-spacing: 2px;
     font-weight: bold;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
     margin-bottom: 20px;
 }
 
 .hero h1 {
-    font-size: 49px;
+    color: #203650;
+    font-size: 48px;
     line-height: 1.2;
-    color: #172b45;
     font-weight: 600;
-    margin-bottom: 16px;
+    margin-bottom: 15px;
 }
 
 .hero h2 {
-    font-size: 21px;
+    color: #52677d;
+    font-size: 20px;
     font-weight: normal;
-    color: #52657a;
     margin-bottom: 22px;
 }
 
 .hero p {
-    color: #68717b;
-    font-size: 16px;
-    max-width: 570px;
+    color: #68727c;
+    max-width: 550px;
 }
 
-.photo-placeholder {
-    width: 270px;
-    height: 330px;
+.photo {
+    width: 255px;
+    height: 320px;
     flex-shrink: 0;
-    background: #f0f2f4;
-    border: 1px solid #e4e7eb;
+    background: #f1f3f5;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     color: #89929c;
     font-size: 13px;
+    overflow: hidden;
 }
 
-/* Allgemeine Abschnitte */
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Inhaltsbereiche */
 
 section {
-    padding: 65px 0;
-    border-top: 1px solid #e9ebee;
+    padding: 62px 0;
+    border-top: 1px solid #e9ebed;
 }
 
-.section-heading {
-    font-size: 27px;
-    color: #172b45;
+.section-label {
+    color: #6685a4;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+section h3 {
+    color: #203650;
+    font-size: 26px;
     font-weight: 600;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
 }
 
-.section-intro {
-    max-width: 720px;
-    color: #66717c;
+section p {
+    max-width: 760px;
+    color: #68727c;
 }
 
 /* Erfahrungen */
 
 .experience-list {
-    margin-top: 25px;
-    max-width: 800px;
+    margin-top: 22px;
 }
 
-.experience-item {
-    display: grid;
-    grid-template-columns: 190px 1fr;
-    gap: 25px;
-    padding: 17px 0;
-    border-bottom: 1px solid #eceef0;
-}
-
-.experience-item strong {
-    color: #263e59;
-}
-
-.experience-item p {
-    color: #69737e;
-    font-size: 14px;
+.experience-list li {
+    margin-left: 20px;
+    padding: 5px 0;
+    color: #606d79;
 }
 
 /* Kenntnisse */
 
-.skills-list {
-    margin-top: 22px;
+.skills {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
+    margin-top: 20px;
 }
 
-.skills-list span {
+.skills span {
+    padding: 7px 14px;
     border: 1px solid #dce2e8;
-    padding: 7px 15px;
-    color: #354d67;
+    color: #40566d;
     font-size: 14px;
 }
 
 /* Projekte */
 
-.project-item {
-    max-width: 760px;
+.project {
     margin-top: 25px;
     padding: 20px 0;
-    border-top: 1px solid #e5e8eb;
+    border-top: 1px solid #e5e9ed;
+    max-width: 760px;
 }
 
-.project-item h3 {
-    color: #263e59;
-    font-size: 19px;
+.project h4 {
+    color: #304963;
+    font-size: 18px;
     margin-bottom: 8px;
-}
-
-.project-item p {
-    color: #68727d;
 }
 
 /* Dokumente */
 
-.document-list {
+.documents {
     margin-top: 20px;
     max-width: 760px;
 }
 
-.document-list a {
+.documents a {
     display: flex;
     justify-content: space-between;
-    padding: 17px 0;
-    border-bottom: 1px solid #e8ebee;
-    color: #315e91;
+    padding: 15px 0;
+    border-bottom: 1px solid #e9ebed;
     text-decoration: none;
+    color: #426c96;
 }
 
-.document-list a:hover {
-    color: #172b45;
+.documents a:hover {
+    color: #203650;
 }
 
-.document-note {
-    color: #77818b;
+.note {
     font-size: 13px;
     margin-top: 15px;
+    color: #858e97;
 }
 
 /* Fusszeile */
 
 footer {
-    border-top: 1px solid #e8ebee;
+    border-top: 1px solid #e9ebed;
     padding: 25px 0;
     color: #89919a;
     font-size: 13px;
 }
 
-/* Handy */
+/* Mobile */
 
 @media (max-width: 750px) {
     .container {
@@ -246,36 +240,31 @@ footer {
     }
 
     nav {
-        align-items: flex-start;
         flex-direction: column;
-        padding: 20px 0;
+        align-items: flex-start;
         gap: 15px;
+        padding: 20px 0;
     }
 
     .nav-links {
         flex-wrap: wrap;
-        gap: 16px;
+        gap: 15px;
     }
 
     .hero {
         flex-direction: column-reverse;
         align-items: flex-start;
         gap: 30px;
-        padding: 55px 0;
+        padding: 50px 0;
     }
 
     .hero h1 {
-        font-size: 38px;
+        font-size: 37px;
     }
 
-    .photo-placeholder {
+    .photo {
         width: 190px;
         height: 230px;
-    }
-
-    .experience-item {
-        grid-template-columns: 1fr;
-        gap: 3px;
     }
 }
 </style>
@@ -289,135 +278,140 @@ footer {
 
         <div class="nav-links">
             <a href="#about">Über mich</a>
-            <a href="#experience">Erfahrungen</a>
+            <a href="#experience">IT-Erfahrungen</a>
             <a href="#skills">Kenntnisse</a>
             <a href="#projects">Projekte</a>
-            <a href="#documents">Dokumente</a>
+            <a href="#documents">Unterlagen</a>
         </div>
     </nav>
 </header>
 
 <main>
-
 <div class="container">
 
     <div class="hero">
-
         <div class="hero-text">
-            <div class="small-heading">Persönliches Portfolio</div>
+            <div class="eyebrow">MEIN PERSÖNLICHES PORTFOLIO</div>
 
             <h1>Hallo, ich bin Seerat.</h1>
 
             <h2>Informatikerin EFZ – Applikationsentwicklung</h2>
 
             <p>
-                Willkommen auf meiner Website.
-                Hier gebe ich einen Einblick in meine bisherigen
-                IT-Erfahrungen, meine Kenntnisse und meine Projekte.
+                Auf meiner Website gebe ich einen Einblick in meine
+                Persönlichkeit, meine bisherigen Erfahrungen und
+                mein Interesse an der Informatik.
             </p>
         </div>
 
-        <!-- Hier später dein eigenes Foto einfügen -->
-        <div class="photo-placeholder">
+        <div class="photo">
             Eigenes Foto
         </div>
-
     </div>
 
     <section id="about">
-        <h2 class="section-heading">Über mich</h2>
+        <div class="section-label">01 / PERSÖNLICHES</div>
+        <h3>Über mich</h3>
 
-        <p class="section-intro">
-            Ich interessiere mich für Informatik und insbesondere
-            für die Entwicklung von Anwendungen. Durch verschiedene
-            Einblicke in die IT konnte ich bereits erste Erfahrungen
-            sammeln und meinen Berufswunsch weiterentwickeln.
+        <p>
+            Ich besuche zurzeit die 3. Sekundarstufe und interessiere
+            mich besonders für Informatik und die Entwicklung von
+            Anwendungen. Ich finde es spannend, wie Programme
+            entstehen und wie man mit eigenen Ideen Lösungen
+            entwickeln kann.
+        </p>
+
+        <p style="margin-top:15px">
+            Ich bin zuverlässig, sorgfältig und geduldig.
+            Ausserdem bin ich neugierig, lerne gerne Neues und
+            arbeite gerne konzentriert an Aufgaben.
+        </p>
+
+        <p style="margin-top:15px">
+            In meiner Freizeit beschäftige ich mich gerne mit
+            kreativen und technischen Interessen, höre Musik,
+            zeichne und übe das Zehnfingerschreiben.
         </p>
     </section>
 
     <section id="experience">
-        <h2 class="section-heading">Meine IT-Erfahrungen</h2>
+        <div class="section-label">02 / EINBLICKE</div>
+        <h3>Meine IT-Erfahrungen</h3>
 
-        <p class="section-intro">
-            Durch Schnupperlehren und Informationsveranstaltungen
-            habe ich verschiedene Bereiche der Informatik kennengelernt.
+        <p>
+            Durch Schnupperlehren bei verschiedenen Unternehmen
+            konnte ich unterschiedliche IT-Berufe kennenlernen.
+            Ausserdem habe ich an mehreren Informationsveranstaltungen
+            teilgenommen und dabei weitere Einblicke in die
+            Informatik erhalten.
         </p>
 
-        <div class="experience-list">
-
-            <div class="experience-item">
-                <strong>UBS</strong>
-                <p>Einblick in den IT-Bereich</p>
-            </div>
-
-            <div class="experience-item">
-                <strong>Swisscom</strong>
-                <p>Einblicke in verschiedene Informatikberufe</p>
-            </div>
-
-            <div class="experience-item">
-                <strong>Zürcher Kantonalbank</strong>
-                <p>Einblick in den Informatikbereich</p>
-            </div>
-
-            <div class="experience-item">
-                <strong>Hotelplan</strong>
-                <p>Einblick in ICT, Netzwerke und IT-Systeme</p>
-            </div>
-
-        </div>
+        <ul class="experience-list">
+            <li>Verschiedene Informatikberufe kennengelernt</li>
+            <li>Einblicke in die Applikationsentwicklung erhalten</li>
+            <li>Erste praktische Erfahrungen mit Hardware und Software gesammelt</li>
+            <li>Mit verschiedenen IT-Systemen gearbeitet</li>
+            <li>Einblicke in Programme und technische Lösungen erhalten</li>
+        </ul>
     </section>
 
     <section id="skills">
-        <h2 class="section-heading">Kenntnisse</h2>
+        <div class="section-label">03 / KENNTNISSE</div>
+        <h3>Meine Kenntnisse</h3>
 
-        <p class="section-intro">
-            Erste praktische Erfahrungen mit folgenden Technologien:
+        <p>
+            Durch die Schule und eigene Übungen konnte ich
+            bereits erste Erfahrungen mit verschiedenen
+            Programmiersprachen und Technologien sammeln.
         </p>
 
-        <div class="skills-list">
+        <div class="skills">
             <span>JavaScript</span>
             <span>HTML</span>
             <span>CSS</span>
+            <span>Scratch</span>
         </div>
     </section>
 
     <section id="projects">
-        <h2 class="section-heading">Meine Projekte</h2>
+        <div class="section-label">04 / PRAKTISCHES</div>
+        <h3>Meine Projekte</h3>
 
-        <p class="section-intro">
-            Hier dokumentiere ich eigene Arbeiten und Projekte.
+        <p>
+            Hier möchte ich eigene Arbeiten und Projekte
+            vorstellen und meine Fortschritte dokumentieren.
         </p>
 
-        <div class="project-item">
-            <h3>Arduino-Reaktionsspiel</h3>
+        <div class="project">
+            <h4>Arduino-Reaktionsspiel</h4>
             <p>
                 Geplantes Abschlussprojekt im Rahmen der Schule.
                 Die Umsetzung hat noch nicht begonnen.
-                Weitere Informationen folgen.
+                Weitere Informationen und Ergebnisse folgen.
             </p>
         </div>
     </section>
 
     <section id="documents">
-        <h2 class="section-heading">Bewerbungsunterlagen</h2>
+        <div class="section-label">05 / UNTERLAGEN</div>
+        <h3>Bewerbungsunterlagen</h3>
 
-        <p class="section-intro">
-            Hier werden meine Bewerbungsunterlagen bereitgestellt.
+        <p>
+            Hier befinden sich meine Bewerbungsunterlagen
+            und weitere Dokumente.
         </p>
 
-        <div class="document-list">
-            <!-- Geschützte Dokumentenlinks später ergänzen -->
+        <div class="documents">
+            <!-- Dokumentenlinks später ergänzen -->
         </div>
 
-        <p class="document-note">
-            Die Dokumente werden nach Einrichtung eines sicheren
-            Zugriffs ergänzt.
+        <p class="note">
+            Die Dokumente werden ergänzt, sobald der sichere
+            Zugriff eingerichtet ist.
         </p>
     </section>
 
 </div>
-
 </main>
 
 <footer>
